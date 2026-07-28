@@ -1,0 +1,17 @@
+[project]
+name = "healthtrack-api"
+version = "0.1.0"
+description = "HealthTrack FastAPI authentication API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlmodel",
+    "psycopg[binary]",
+    "python-jose[cryptography]",
+    "passlib[bcrypt]",
+    "python-multipart",
+    "python-dotenv",
+    "pyotp",
+]
